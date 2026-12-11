@@ -2,6 +2,8 @@
 
 DATASCI 507 final project, Nirav Jaiswal.
 
+AI notice: used AI to format the readme and help put paper into IEEE format
+
 ## What it does
 
 The project asks two questions:
